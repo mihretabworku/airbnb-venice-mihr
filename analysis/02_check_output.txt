@@ -1,0 +1,69 @@
+[#28] CIN codes on 2+ listings: 793 codes, 2442 listings
+Pattern breakdown (codes / listings):
+                                                        codes  listings
+pattern                                                                
+same host, includes private rooms (rooms of one flat?)    311       998
+same host, listings >200 m apart                          120       467
+same host, 50-200 m apart                                 148       378
+different hosts share one code                            105       341
+same host, same spot (same flat/building)                 109       258
+
+Top 8 most-shared codes:
+                     n  hosts                    room_types  max_spread_m                                                 pattern
+cin                                                                                                                              
+IT027042B47XW3L305  13      3               Entire home/apt         776.0                          different hosts share one code
+IT027042C2ZDGG2L5U  13      1                  Private room         340.0                        same host, listings >200 m apart
+IT027042A129GQWL5O  12      1                  Private room         196.0  same host, includes private rooms (rooms of one flat?)
+IT027042C2ZSAJR4MJ  11      2                  Private room         379.0                          different hosts share one code
+IT027042B7Y5OH9LEK  10      1                  Private room          11.0  same host, includes private rooms (rooms of one flat?)
+IT027042B47XW3L3O5  10      3  Entire home/apt/Private room         229.0                          different hosts share one code
+IT027042B4A49HLBZY   9      1                  Private room         165.0  same host, includes private rooms (rooms of one flat?)
+IT027042B4C2NFW3JV   9      1  Entire home/apt/Private room         225.0                        same host, listings >200 m apart
+
+Examples to open on Airbnb by hand:
+  CIN IT027042B47XW3L305:
+                                     listing_url host_name       room_type neighbourhood_cleansed                                          name
+https://www.airbnb.com/rooms/1732610820662617421      Milo Entire home/apt               Castello                       New Flat modern Central
+https://www.airbnb.com/rooms/1609702742836034754     Mirco Entire home/apt               Castello Flat romantic venetian near Arsenale entrance
+https://www.airbnb.com/rooms/1609698362298973427     Mirco Entire home/apt               Castello                  Casanova Flat central venice
+https://www.airbnb.com/rooms/1667498617864239556    Alvise Entire home/apt               Castello             Palace inn Flat Arsenale Biennale
+  CIN IT027042C2ZDGG2L5U:
+                                     listing_url host_name    room_type neighbourhood_cleansed                     name
+https://www.airbnb.com/rooms/1077608680774470022      Luca Private room             Piave 1860 经济双人间Economy Double Room
+ https://www.airbnb.com/rooms/902190326979096728      Luca Private room             Piave 1860      标准双床间1 two-bed room
+ https://www.airbnb.com/rooms/904815514706557277      Luca Private room             Piave 1860       大型双人间1 Double Room
+https://www.airbnb.com/rooms/1313107320635037652      Luca Private room             Piave 1860 典雅三人间Elegant triple room
+  CIN IT027042C2ZSAJR4MJ:
+                                     listing_url host_name    room_type neighbourhood_cleansed              name
+https://www.airbnb.com/rooms/1306376515094914292      Zifu Private room             Piave 1860               家庭间
+https://www.airbnb.com/rooms/1306419134406424306      Zifu Private room             Piave 1860               双床间
+https://www.airbnb.com/rooms/1163800464559750042         胡 Private room             Piave 1860          gioia双人间
+https://www.airbnb.com/rooms/1673009507684827319         胡 Private room             Piave 1860 双人床double bed可以加床
+
+[#30] same host, 3+ listings in same ~15 m cell: 201 spots, 803 listings
+By room type:
+                                     size  sum
+rooms                                         
+Entire home/apt                        70  274
+Entire home/apt/Hotel room              1    5
+Entire home/apt/Private room           26  106
+Hotel room                              1    4
+Hotel room/Private room/Shared room     1    9
+Private room                          102  405
+Host size of these clusters (listings of the host overall):
+hostsize
+<=5     90
+6-20    81
+21+     30
+
+Largest 8 clusters:
+                                      n               host  hostsize                                rooms         area                                                                                                            names
+host_id             cell                                                                                                                                                                                                               
+744295083           45.4323_12.3312  16  Palazzo Dei Fiori        16                         Private room    San Marco                      Leccio by Palazzo dei Fiori | Girasole by Palazzo dei Fiori | Ortensia by Palazzo dei Fiori
+60899241            45.4471_12.3265  11            Alberto        12                      Entire home/apt   Cannaregio  Private Courtyard, 2 Baths, Easy Ai | Private Courtyard, 2 Baths, Easy Ai | Rare Private Court: Modern & Fast A
+94193482            45.4384_12.3281  10            Valeria        10                      Entire home/apt     San Polo  Ginepro - Palazzo Morosini degli Sp | RabarbarO - Palazzo Morosini degli  | Coriandolo - Palazzo Morosini degli
+276848376           45.4835_12.2333   9        Anda Venice         9  Hotel room/Private room/Shared room   Piave 1860                           9-Bed Private Dormitory Room | 1 bed in 6 Bed female Dorm | 1 bed in 9 Bed female Dorm
+596296625           45.3488_12.3193   9              Turzo         9                         Private room     Alberoni  Stanza 10 con bagno privato, TV, AC | B&B Le Dune , Stanza 3 con bagno pr | B&B Le Dune , Stanza 2 con bagno pr
+402591285           45.4385_12.3247   9              Marco         9                      Entire home/apt     San Polo                              Palazzo Venere - Fotografo | Palazzo Venere - Pop 1970 | Palazzo Venere - Scrittore
+542219159           45.4416_12.3251   8          Palazzina        10                      Entire home/apt  Santa Croce                         Palazzina Riva - Deluxe Plus 07 | Palazzina Riva - Noble 05 | Palazzina Riva - Deluxe 09
+1673644289562495453 45.4849_12.2403   7    Vite Rossa Home         8                      Entire home/apt   Piave 1860  Vite Rossa Home - [Suite 6 San Marc | Vite Rossa Home - [Suite 1 Dorsodur | Vite Rossa Home - [Suite 2 Santa Cr

@@ -1,0 +1,55 @@
+========================================================================
+(A) PROPENSITY-SCORE MATCHING (Causality Tools 3, slide 11)
+Step 1: logit P(problem=1 | room type, guests, bedrooms, bathrooms, neighbourhood) -> propensity score
+Step 2: pair each problem listing with the normal listing with the closest score (caliper 0.01, with replacement)
+  matched 1,622 of 1,636 problem listings
+  ATT rating :     -0.08  (se 0.01)
+  ATT nights :    -19.60  (se 3.07)
+  ATT rev    :  -1861.84  (se 1182.07)
+  Balance check (means):
+              treated  matched control  all normal
+accommodates     3.92             3.79        3.81
+bedrooms         1.62             1.57        1.60
+bathrooms        1.43             1.41        1.28
+entire           0.77             0.78        0.81
+
+========================================================================
+(B) ROBUSTNESS: does the negative sign survive other choices? (b, t)
+  1 Baseline (Sep 2026)                                n= 6896 | rating -0.11 (-11.1) | nights  -33.2 (-13.6) | rev    -4886 (-4.8)
+  2 Big host = 10+ listings instead of 21+             n= 6896 | rating -0.13 (-15.0) | nights  -36.9 (-16.5) | rev    -6183 (-6.7)
+  3 Entire homes only                                  n= 5550 | rating -0.11 (-11.3) | nights  -37.2 (-13.9) | rev    -4496 (-3.7)
+  4 Extra controls: host experience, minimum nights    n= 6896 | rating -0.11 (-10.9) | nights  -34.4 (-13.9) | rev    -5237 (-5.3)
+  5 Historic centre only                               n= 4800 | rating -0.11 (-11.2) | nights  -35.2 (-12.8) | rev    -5660 (-4.6)
+  6 Other snapshot (Jul 2026)                          n= 6835 | rating -0.12 (-11.9) | nights  -32.1 (-13.2) | rev    -6505 (-8.5)
+
+========================================================================
+(C) DIFFERENCE-IN-DIFFERENCES: Venice's 2025 short-let regulation
+Event: new city regulation for tourist lets in the historic centre (120-day declaration / 'premium' SCIA,
+moratorium on new tourist lets in the centre until 31 Dec 2026), in force from spring 2025.
+Treated: historic centre. Control: mainland Mestre/Marghera (rule does not apply).
+Outcome: NEW listings entering per quarter (quarter of a listing's first review) - entry is what a moratorium should stop.
+New entire-home listings per quarter (only listings still present Dec 2025-Sep 2026):
+grp     centre  mainland
+q                       
+2023Q1     104        18
+2023Q2     159        36
+2023Q3     112        47
+2023Q4      88        25
+2024Q1     138        31
+2024Q2     218        62
+2024Q3     156        64
+2024Q4      85        37
+2025Q1     107        53
+2025Q2     229       110
+2025Q3     163        69
+2025Q4     104        58
+2026Q1     157        56
+2026Q2     254       125
+
+DiD on log(new listings): centre change minus mainland change = -0.38  (≈ -31% for the centre relative to trend)
+Regression y = a + b1*centre + b2*(centre x post) + quarter FE: b2 = -0.38 (t -2.7, n=28)
+Parallel-trend check: pre-period slope of (centre - mainland) gap = -0.099 per quarter (close to 0 = OK)
+DiD allowing a separate linear trend for the centre: b2 = +0.21 (t 1.2)
+VERDICT: the pre-trend is NOT flat (centre was already losing ground before 2025), so condition 3 of the professor's
+DiD checklist (same trend) fails; once the trend is allowed for, the estimate changes. Not credible causal evidence.
+Caveat: listings that exited before Dec 2025 are not in our data (survivorship) - affects older cohorts in both areas.

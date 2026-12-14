@@ -1,0 +1,62 @@
+LATEST SNAPSHOT 2026-09: 8,844 listings | active (>=1 review last 12m): 7,243 (82%)
+
+Listings by area:
+area
+Historic centre                              6077
+Mainland (Terraferma)                        1989
+Other islands (Lido, Giudecca, Murano...)     778
+
+Room type share:
+room_type
+Entire home/apt    0.772
+Private room       0.223
+Hotel room         0.004
+Shared room        0.001
+
+[1] LICENCE / CIN
+  no licence shown: 735 (8.3%)
+  'applied for CIN' / pending: 19
+  exempt: 11
+  valid-looking CIN: 7,942
+  CIN codes used on 2+ listings: 793 codes covering 2,442 listings (max 13 listings on one code)
+
+[2] 120-NIGHT CAP (entire homes)
+  entire homes with estimated occupancy >120 nights: 2,411 of 6,826 (35%)
+  entire homes available 300+ days in next year: 2,131 (31%)
+
+[3] HOST LOCATION
+  host says Venice area: 56% | elsewhere: 16% | unknown: 28%
+  host located outside Italy: 311 listings (3.5%)
+
+[4] HOST CONCENTRATION
+  share of listings by host size:
+host_size
+1       0.291
+2       0.130
+3-5     0.207
+6-20    0.239
+21+     0.134
+  hosts: 3,894 | top 10 hosts control 8.5% of listings | top 1% of hosts control 16.0%
+  share of estimated revenue by host size:
+host_size
+1       0.319
+2       0.148
+3-5     0.187
+6-20    0.188
+21+     0.159
+
+[5] 'WHOLE BUILDING' CLUSTERS (same host, same ~15m spot)
+  host-spots with 3+ listings: 201 covering 803 listings
+
+[6] GHOST / INACTIVE LISTINGS
+  no review in last 12 months: 1,601 (18%); of these never reviewed: 681
+
+[7] TREND ACROSS SNAPSHOTS
+snapshot  listings  entire_home  multi_host_share  host_21plus_share  hosts
+ 2025-12      8605        0.776             0.710              0.118   3806
+ 2026-03      7865        0.804             0.686              0.117   3665
+ 2026-07      8766        0.774             0.711              0.132   3843
+ 2026-09      8844        0.772             0.709              0.134   3894
+  2025-12 -> 2026-03: new listings 504, disappeared 1,244
+  2026-03 -> 2026-07: new listings 1,248, disappeared 347
+  2026-07 -> 2026-09: new listings 444, disappeared 366

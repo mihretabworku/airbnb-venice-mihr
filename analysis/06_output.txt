@@ -1,0 +1,14 @@
+ADDITIONAL DATA: Airbnb listings per 1,000 residents by area (listings Sep 2026; residents 2025)
+                                          pop2015  pop2025  pop_change_%  listings  listings_per_1000_res  active_entire_per_1000_res  big_host_share_%
+area                                                                                                                                                   
+Q1 San Marco-Castello-S.Elena-Cannaregio    33306    28512         -14.4      4195                  147.0                       102.0              15.0
+Q2 Dorsoduro-S.Polo-S.Croce-Giudecca        22283    19113         -14.2      2053                  107.0                        81.0              18.0
+Q3 Lido-Malamocco-Alberoni                  16709    15346          -8.2       415                   27.0                        15.0              13.0
+Q4 Pellestrina-S.Pietro in Volta             3864     3337         -13.6        48                   14.0                         9.0              52.0
+Q5 Murano-S.Erasmo                           5142     4545         -11.6       104                   23.0                        17.0               3.0
+Q6 Burano-Mazzorbo-Torcello                  2799     2310         -17.5        40                   17.0                        13.0               0.0
+Mainland (quartieri 8-13)                  179249   178132          -0.6      1989                   11.0                         5.0               5.0
+
+(unmapped small-island listings: 0)
+Correlation across the 7 areas: listings per 1,000 residents vs population change 2015-25 = -0.36
+Descriptive only (7 areas): consistent with research (Garcia-Lopez et al. 2020) that harm concentrates where listings concentrate; NOT causal.

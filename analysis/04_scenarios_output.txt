@@ -1,0 +1,18 @@
+SOLUTION SCENARIOS (Sep 2026 snapshot, 8,844 listings)
+                                            policy  listings_removed  share_all  share_hist_centre  revenue_at_risk  avg_rating_removed
+ S1 Verify licences (remove no/suspicious licence)              1543      0.174              0.158            0.096               4.638
+        S2 Ghost clean-up (no review in 12 months)              1601      0.181              0.172            0.000                 NaN
+S3 Cap: max 5 listings per host in historic centre              1533      0.173              0.252            0.203               4.681
+             S4 Whole buildings in historic centre               245      0.028              0.040            0.038               4.801
+                                 S1+S2+S3 combined              3692      0.417              0.455            0.282               4.668
+
+Average rating of listings kept (all active): 4.75
+
+Net revenue loss under absorption (share of displaced demand rebooked on remaining Airbnb listings):
+  S1 Verify licences (remove no/suspicious lice  0%: -9.6% | 50%: -4.8% | 80%: -1.9%
+  S2 Ghost clean-up (no review in 12 months)     0%: -0.0% | 50%: -0.0% | 80%: -0.0%
+  S3 Cap: max 5 listings per host in historic c  0%: -20.3% | 50%: -10.1% | 80%: -4.1%
+  S4 Whole buildings in historic centre          0%: -3.8% | 50%: -1.9% | 80%: -0.8%
+  S1+S2+S3 combined                              0%: -28.2% | 50%: -14.1% | 80%: -5.6%
+
+S5 Enforce 120-night cap on entire homes in historic centre: 1,896 homes affected, revenue at risk 23.3% (before absorption)

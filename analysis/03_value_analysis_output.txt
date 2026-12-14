@@ -1,0 +1,30 @@
+======================================================================
+ANALYSIS 1: value of 'problem listings' vs comparable listings (Sep 2026, active listings)
+Active listings analysed: 6,896 | problem listings: 1,636 (24%)
+  of which host 21+: 959 | whole building: 235 | suspicious licence: 566
+
+[1] RAW COMPARISON (no controls)
+         rating       rev  nights  price_n  accommodates
+normal     4.78  30896.87  124.51   259.82          3.81
+problem    4.67  29880.92   93.19   366.17          3.93
+
+Share of active listings that are 'problem': 23.7%
+Share of estimated revenue they generate:     23.1%
+
+[2] REGRESSION WITH CONTROLS: Y = a + b*PROBLEM + controls (room type, size, neighbourhood FE)
+    b = difference between problem and comparable normal listings
+  rating : b =      -0.11  (se 0.01, t = -11.1, n = 6,896)
+  rev    : b =   -4886.39  (se 1007.97, t = -4.8, n = 6,896)
+  nights : b =     -33.15  (se 2.44, t = -13.6, n = 6,896)
+
+[3] MATCHING: each problem listing paired with the most similar normal listing
+    exact match on neighbourhood + room type; nearest on guests, bedrooms, bathrooms, location
+  matched pairs: 1,636
+  ATT rating :      -0.10  (se 0.01)
+  ATT rev    :   -4652.71  (se 1149.25)
+  ATT nights :     -33.27  (se 3.05)
+
+[4] SAME REGRESSION, SEPARATELY BY TYPE OF PROBLEM LISTING
+  f_big: rating -0.13 (t -12.6) | rev -3406.23 (t -2.6) | nights -39.95 (t -14.6)
+  f_bldg: rating +0.00 (t 0.1) | rev -979.27 (t -0.4) | nights -14.16 (t -2.4)
+  f_cin: rating -0.08 (t -4.0) | rev -8416.60 (t -5.8) | nights -22.35 (t -5.4)
